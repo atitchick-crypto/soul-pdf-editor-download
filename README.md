@@ -33,9 +33,9 @@ The app is not code-signed, so the system warns you. Download it from this page 
 
 ## Bản thử nghiệm / Early version
 
-Đây là bản đầu tiên. **Hãy giữ bản sao của tài liệu quan trọng.** App chưa được thử với nhiều loại file PDF; trên macOS mới chỉ kiểm tra việc khởi động. Với thông tin mật, hãy tự kiểm tra lại file sau khi che.
+Đây là bản đầu, còn đang hoàn thiện. **Hãy giữ bản sao của tài liệu quan trọng.** App chưa được thử với nhiều loại file PDF; trên macOS mới chỉ kiểm tra việc khởi động và sửa chữ. Với thông tin mật, hãy tự kiểm tra lại file sau khi che.
 
-This is the first version. **Keep copies of important documents.** It has not been tested with a broad set of PDF files; on macOS only starting the app has been checked. After redacting confidential information, check the file yourself.
+This is an early version, still being improved. **Keep copies of important documents.** It has not been tested with a broad set of PDF files; on macOS only starting the app and editing text have been checked. After redacting confidential information, check the file yourself.
 
 - Chuyển file Office sang PDF cần LibreOffice / Converting Office files needs LibreOffice.
 - Nhận dạng chữ trên macOS cần Tesseract / Text recognition on macOS needs Tesseract.
